@@ -29,7 +29,7 @@ Leave the existing API unchanged, and do not call it from your program. `main` a
 ### 1. Create your branch from the project root before you change any code:
 
 ```bash
-git checkout -b John-david-1998-03-01
+git checkout -b [your name]
 ```
 
 ### 2. Run the current API from the project root and leave that terminal open:
